@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mdxjs.com">
+  <a href="https://github.com/ahmetb/kubectl-tree">
     <img alt="kubectl tree logo" src="assets/logo/logo.png" width="140" />
   </a>
 </p>
@@ -42,6 +42,7 @@ namespace as the specified object.
 - `-A`, `--all-namespaces`: Search namespaced and non-namespaced objects in all namespaces.
 
 - `-l`, `--selector`: Selector (label query) to filter on. Supports equality (`=`, `==`, `!=`), set-based (`in`, `notin`), and existence operators. Examples:
+
   - `-l key1=value1,key2=value2` (equality)
   - `-l "env in (prod,staging)"` (set-based)
   - `-l "tier=frontend,env!=test"` (mixed)
